@@ -1,1 +1,1 @@
-rgr
+[Support Discord](https://discord.gg/ygBPZH65K9)
