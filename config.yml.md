@@ -1,4 +1,5 @@
-```#Stay on the newest version to get better features!
+```
+#Stay on the newest version to get better features!
 #Enable or disable automatic ingame update notification on join
 UpdateChecker: 'true'
 
