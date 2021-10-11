@@ -1,0 +1,1 @@
+https://github.com/Produktecheck/CommandTool/wiki
