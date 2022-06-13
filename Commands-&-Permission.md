@@ -4,5 +4,6 @@
 | /commandtool reload  | Reloads the plugin  | commandtool.admin  |
 | /commandtool language  | change the language  | commandtool.admin  |
 | /commandtool command  | add or remove a custom command  | commandtool.admin  |
+| /commandtool check  | check a player  | commandtool.admin  |
 | -  | Displays the actual plugins  | commandtool.bypass  |
 | -  | Assign a commandtool group  | commandtool.group.[groupname]  |
